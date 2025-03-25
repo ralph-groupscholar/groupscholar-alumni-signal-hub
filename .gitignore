@@ -1,0 +1,6 @@
+.DS_Store
+*.fasl
+*.lisp~
+
+# Quicklisp cache
+/.qlot

@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
+
+sbcl --non-interactive \
+  --load "$ROOT_DIR/src/main.lisp" \
+  --eval '(gs-alumni:main)' \
+  --eval '(quit)'
