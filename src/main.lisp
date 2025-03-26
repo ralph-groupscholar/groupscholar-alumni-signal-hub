@@ -1,3 +1,10 @@
+#.(let ((setup (merge-pathnames "quicklisp/setup.lisp" (user-homedir-pathname))))
+    (when (probe-file setup)
+      (load setup))
+    (when (find-package :ql)
+      (funcall (intern "QUICKLOAD" :ql) :postmodern))
+    nil)
+
 (defpackage :gs-alumni
   (:use :cl)
   (:export :main :parse-opts))
